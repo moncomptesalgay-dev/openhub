@@ -1,16 +1,31 @@
 <img src="images/banner.svg" alt="OpenHub" width="100%">
 
-OpenHub is a Windows app that puts Claude, ChatGPT, Gemini and DeepSeek on the same project. You explain what you want once. One model plans the work, the others share it out, and you can follow along or go do something else.
+OpenHub is a Windows app that puts Claude, ChatGPT, Gemini and DeepSeek on the same project. You bring an idea. They argue it into a proper design, split up the work and build it, while you follow along or go do something else.
 
 It runs on the subscriptions you already have, through each provider's official tools. There is no pay-per-use billing to keep an eye on.
 
+> [!NOTE]
+> OpenHub is still in development, design mode included. Things change often, and there is no public download yet.
+
 <img src="images/discussion.webp" alt="A project in OpenHub: the coordinator hands out the work, two missions are finished and two agents are still busy" width="100%">
 
-## One request, several pairs of hands
+## Design it before you build it
 
-Take the project in these screenshots. The request was one sentence: make a playable version with waves of enemies.
+A rough idea is enough to start. In design mode, two to five models talk it through and share the roles between them: running the discussion, bringing ideas, looking for what is wrong with them, checking what is technically possible, writing it all down.
 
-The coordinator turned it into missions, each with a goal, an owner and a way to check the result. Gemini wrote the waves. GPT read the code afterwards and found that an enemy falling off the map would block the game. Claude is animating the enemies while GPT builds the score display.
+Someone is always there to object. In the example below, Gemini wants each wave to start as soon as the last one is beaten. GPT answers that players would never get to reload or heal, and that an enemy stuck in the scenery would keep the wave from ending. The design changes.
+
+<img src="images/design.webp" alt="Design mode: three models debate the pacing of a game on the left, and the design document fills in on the right" width="100%">
+
+The design document takes shape next to the conversation. Every decision is marked as confirmed by you, agreed between the models, assumed for now, or still to be checked. You can step in at any point, rewrite a section yourself or refuse a decision. Earlier versions are kept.
+
+You choose how deep they go, from a quick exchange to a thorough debate. When the document is ready it goes to the planning stage, or waits for you to read it first. The coordinator can also call a design session by itself in the middle of a project, when something new deserves some thought. That can be switched off.
+
+## Then the team builds it
+
+Same example, one sentence as a request: make a playable version with waves of enemies.
+
+The coordinator turns it into missions, each with a goal, an owner and a way to check the result. Gemini writes the waves. GPT reads the code afterwards and finds that an enemy falling off the map would block the game. Claude then animates the enemies while GPT builds the score display.
 
 Agents can write to each other, ask you a question, or say that they are stuck. When one reaches its usage limit, its mission waits or moves to another model.
 
@@ -59,6 +74,6 @@ Signing in to OpenHub with Google or GitHub is optional. It does one thing: show
 
 ## Where it stands
 
-OpenHub is in active development and is not available to download yet. It runs on Windows, and the interface is in French. This repository holds the project's public page, not its source code.
+OpenHub is in active development. It runs on Windows only, the interface is in French, and there is no public download yet. This repository holds the project's public page, not its source code.
 
 <sub>The screenshots show a demo project with sample data. OpenHub is an independent project and is not affiliated with Anthropic, OpenAI, Google, DeepSeek, dl.new, Epic Games, Blender or Tripo.</sub>
